@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "*.erd": "json",
+        "*.vuerd": "json",
+        ".envdev": "properties",
+        "lcd.h": "c",
+        "btns.h": "c"
+    }
+}
